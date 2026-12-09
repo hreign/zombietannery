@@ -1,0 +1,7 @@
+{
+  "itemGroup.zombietannery": "Tannerie de zombies",
+  "fml.menu.mods.info.description.zombietannery": "Un petit mod NeoForge qui transforme les restes de zombies en cuir utilisable. Les zombies lâchent 0 à 2 peaux pourries, transformables en cuir.",
+  "item.zombietannery.rotten_hide": "Peau pourrie",
+  "item.zombietannery.rotten_leather": "Cuir pourri",
+  "item.zombietannery.wet_rotten_leather": "Cuir pourri mouillé"
+}

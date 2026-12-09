@@ -1,0 +1,7 @@
+{
+  "itemGroup.zombietannery": "ゾンビ製革所",
+  "neoforge.screen.mods.info.description.zombietannery": "ゾンビの残り物を使用可能な革に変える小さな NeoForge MOD です。ゾンビは 0～2 個の腐った皮をドロップし、革に加工できます。",
+  "item.zombietannery.rotten_hide": "腐った皮",
+  "item.zombietannery.rotten_leather": "腐った革",
+  "item.zombietannery.wet_rotten_leather": "濡れた腐った革"
+}

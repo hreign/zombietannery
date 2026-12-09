@@ -1,0 +1,15 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.148' apply false
+}
+
+subprojects {
+    tasks.withType(Jar).configureEach {
+        destinationDirectory.set(rootProject.layout.projectDirectory.dir('dist'))
+        archiveBaseName.set("${project.mod_id}-neoforge-${project.minecraft_version}")
+        archiveVersion.set(project.mod_version)
+    }
+}
+
+tasks.register('cleanDist', Delete) {
+    delete layout.projectDirectory.dir('dist')
+}

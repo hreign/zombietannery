@@ -1,0 +1,16 @@
+{
+  "type": "zombietannery:wet_rotten_leather",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "zombietannery:rotten_leather"
+    },
+    {
+      "item": "minecraft:water_bucket"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "zombietannery:wet_rotten_leather"
+  }
+}

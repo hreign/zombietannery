@@ -1,0 +1,7 @@
+{
+  "itemGroup.zombietannery": "Zombie Tannery",
+  "fml.menu.mods.info.description.zombietannery": "A small NeoForge mod that turns zombie leftovers into usable leather. Zombies drop 0-2 rotten hides, which can be crafted into leather.",
+  "item.zombietannery.rotten_hide": "Rotten Hide",
+  "item.zombietannery.rotten_leather": "Rotten Leather",
+  "item.zombietannery.wet_rotten_leather": "Wet Rotten Leather"
+}

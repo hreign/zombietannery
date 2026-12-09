@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="hreign"
+iconFile="icon.png"
+description='''
+Zombies drop 0-2 rotten hides, which can be crafted into leather.
+一个小型 NeoForge 模组，可以把僵尸的额外掉落物变成可用的皮革。
+僵尸死亡时掉落 0-2 个腐皮，可加工成皮革。
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[${neo_version},)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

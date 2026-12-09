@@ -1,0 +1,7 @@
+{
+  "itemGroup.zombietannery": "僵尸制革厂",
+  "fml.menu.mods.info.description.zombietannery": "一个小型 NeoForge 模组，可以把僵尸的额外掉落物变成可用的皮革。僵尸死亡时掉落 0–2 个腐皮，可加工成皮革。",
+  "item.zombietannery.rotten_hide": "腐皮",
+  "item.zombietannery.rotten_leather": "腐皮革",
+  "item.zombietannery.wet_rotten_leather": "湿腐皮革"
+}

@@ -1,0 +1,7 @@
+{
+  "itemGroup.zombietannery": "Curtiduría de zombis",
+  "neoforge.screen.mods.info.description.zombietannery": "Un pequeño mod de NeoForge que convierte los restos de zombis en cuero utilizable. Los zombis sueltan 0–2 pieles podridas, que se pueden transformar en cuero.",
+  "item.zombietannery.rotten_hide": "Piel podrida",
+  "item.zombietannery.rotten_leather": "Cuero podrido",
+  "item.zombietannery.wet_rotten_leather": "Cuero podrido mojado"
+}
